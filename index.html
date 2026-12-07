@@ -155,6 +155,20 @@ html{scroll-padding-top:calc(var(--header-height) + 12px)}
 @media(hover:none){.exp-row:hover,.work-row:hover{padding-left:0;background:transparent}.work-row:hover .work-arrow{transform:none}.round-link:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.mobile-nav{transition:none}}
 
+/* Hero alignment: match the centered header and section content, independent of flex sizing. */
+.hero > .hero-content.shell {
+  flex: 0 0 auto;
+  width: min(var(--max), calc(100% - 2 * var(--gutter)));
+  max-width: var(--max);
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+@media (max-width: 690px) {
+  .hero > .hero-content.shell {
+    width: calc(100% - 2 * var(--gutter));
+    margin-inline: auto;
+  }
+}
 </style>
 </head>
 <body>
